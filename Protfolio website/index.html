@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Protfolio </title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<style>
+    .chat-btn{
+        background-color: aqua;
+        border: none;
+        width: 100px;
+        height: 20px;
+        border-radius: 20px;
+    }
+</style>
+
+<body>
+    <!-- Header Section -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>M~P.</h1>
+            </div>
+            <nav>
+                <ul>
+                    <i class="fa-solid fa-house"></i>
+                    <li><a href="#">Home</a></li>
+                    <i class="fa-solid fa-eject"></i>
+                    <li><a href="#">About Us</a></li>
+                    <i class="fa-solid fa-taxi"></i>    
+                    <li><a href="#">Services</a></li>
+                    <i class="fa-solid fa-user"></i>
+                    <li><a href="#">Portfolio</a></li>
+                    <i class="fa-solid fa-address-book"></i>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <!-- Hero Section -->
+<section class="hero">
+    <div class="container hero-container">
+        <!-- Left Side -->
+        <div class="hero-text">
+            <h1>Hi There,<br> I'm <span class="name-main">Manoj<span class="name-accent">Goswami</span></span></h1>
+            <h3>I Am Into <span class="highlight">Web Development</span></h3>
+
+            <a href="#about" class="btn about-btn">About Me <i class="fas fa-arrow-down"></i></a>
+
+            <div class="hero-socials">
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-telegram-plane"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-dev"></i></a>
+            </div>
+        </div>
+
+        <!-- Right Side Image -->
+        <div class="hero-image">
+            <img src="images/sohit-ACc4onksz7o-unsplash.jpg" alt="">
+        </div>
+    </div>
+</section>
+
+
+    <!-- About Section -->
+    <section class="about">
+        <div class="container">
+            <h2>About Me</h2>
+           <pre>
+           Hi, I'   m Manoj Goswami 👋 I love transforming ideas into interactive web experiences.
+           </pre>
+            <div class="about-buttons">
+                <button class="chat-btn"><a href="#contact">chat</a></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services">
+        <div class="container">
+            <h2>Services</h2>
+            <div class="service-cards">
+                <div class="service-card">
+                    <i class="fas fa-search"></i>
+                    <h3>UX Research</h3>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis aute irure dolor in reprehenderit.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-laptop-code"></i>
+                    <h3>Web Development</h3>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis aute irure dolor in reprehenderit.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-mobile-alt"></i>
+                    <h3>App Design</h3>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis aute irure dolor in reprehenderit.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-paint-brush"></i>
+                    <h3>Web Design</h3>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis aute irure dolor in reprehenderit.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="portfolio">
+        <div class="container">
+            <h2>Portfolio</h2>
+            <div class="portfolio-cards">
+                <!-- Card 1 -->
+                <div class="portfolio-card">
+                    <img src="./images'/6.jpg" alt="Project 1">
+                    <h3>Project 1</h3>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis aute irure dolor in reprehenderit.</p>
+                </div>
+                <!-- Card 2 -->
+                <div class="portfolio-card">
+                    <img src="./images'/1.jpg" alt="Project 2">
+                    <h3>Project 2</h3>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis aute irure dolor in reprehenderit.</p>
+                </div>
+                <!-- Card 3 -->
+                <div class="portfolio-card">
+                    <img src="./images'/4.jpg" alt="Project 3">
+                    <h3>Project 3</h3>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis aute irure dolor in reprehenderit.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <!-- <h2>Contact Me</h2> -->
+            <form action="#" method="POST">
+                <div class="form-group">
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Your Email</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Your Message</label>
+                    <textarea id="message" name="message" placeholder="Enter your message" required></textarea>
+                </div>
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- image slider  -->
+<section id="skills" class="skills">
+        <h2 style="padding-top: 35px; color:firebrick;">skills</h2>
+        <div class="skill-list">
+            <div class="skill"><img src="html.jpg" alt="" width="100%" height="100%">
+            </div>
+            <div class="skill">
+                <img src="css.png" alt="" width="100%" height="100%">
+            </div>
+
+            <div class="skill">
+                <img src="phython.jpg" alt="" width="100%" height="100%">
+            </div>
+
+            <div class="skill">
+                <img src="js.jpeg" alt="" width="100%" height="100%">
+            </div>
+        </div>
+        <button class="btn" onclick="slidepre()"><i class="fa-solid fa-arrow-left"></i></button>
+        <button class="btn" onclick="slidenext()"><i class="fa-solid fa-arrow-right"></i></button>
+    </section>
+    <!-- Footer Section -->
+<footer class="new-footer">
+    <div class="container footer-grid">
+        <!-- Portfolio Description -->
+        <div class="footer-col">
+            <h3>Manoj's Portfolio</h3>
+            <p>Thank you for visiting my personal portfolio website. Connect with me over socials.</p>
+            <p>Keep Rising 🚀</p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-col">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><i class="fas fa-angle-right"></i> <a href="#">Home</a></li>
+                <li><i class="fas fa-angle-right"></i> <a href="#">About</a></li>
+                <li><i class="fas fa-angle-right"></i> <a href="#">Services</a></li>
+                <li><i class="fas fa-angle-right"></i> <a href="#">Portfolio</a></li>
+                <li><i class="fas fa-angle-right"></i> <a href="#">Contact</a></li>
+            </ul>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="footer-col">
+            <h3>Contact Info</h3>
+            <p><i class="fas fa-phone"></i> +91 7014084212</p>
+            <p><i class="fas fa-envelope"></i> goswamimanoj900@gmail.com</p>
+            <p><i class="fas fa-map-marker-alt"></i> Jaipur 303804</p>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="#"><i class="fas fa-envelope"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-telegram"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>Designed with <span class="heart">❤️</span> by <strong>Manoj goswami</strong></p>
+    </div>
+</footer>
+
+</body>
+<script src="js/app.js"></script>
+
+</html>
